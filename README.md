@@ -2,325 +2,292 @@
 
 # 🛡️ Aegis-Sea
 
-### Resilient Cyber-Physical Defense & Automated Incident Response for Undersea Critical Infrastructure
+### Resilient Cyber-Physical Threat Intelligence and Automated Pre-emptive Failover for Subsea Optical Fiber Infrastructure
 
+[![Status: Capstone Complete](https://img.shields.io/badge/Status-Capstone%20Complete-16A34A)](#-project-roadmap--milestones)
+[![Capstone Paper (PDF)](https://img.shields.io/badge/Capstone%20Paper-Read%20PDF-1D4ED8)](PAPERS/Aegis_Sea_Capstone_Paper.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Node.js 24 LTS](https://img.shields.io/badge/Node.js-24%20LTS-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![CesiumJS](https://img.shields.io/badge/CesiumJS-3D%20Globe-68A063?logo=cesium&logoColor=white)](https://cesium.com/)
 [![Built On: God's Eye View](https://img.shields.io/badge/Built%20On-God's%20Eye%20View-F97316)](https://github.com/bilawalsidhu/gods-eye-view)
-[![Capstone Paper (PDF)](https://img.shields.io/badge/Capstone%20Paper-Read%20PDF-1D4ED8)](PAPERS/Aegis_Sea_Capstone_Paper.pdf)
 
-**Defending the physical backbone of the global internet when the surveillance telemetry itself cannot be trusted.**
-
----
+**Defending the physical backbone of the global internet when surveillance telemetry itself cannot be trusted.**
 
 *Fordham University · Department of Computer and Information Sciences*  
-*CISC 6090: Capstone in Cybersecurity*
+*CISC 6090: Capstone in Cybersecurity (Fall 2026)*
 
 **Author:** Rayed Jawad · [rjawad1@fordham.edu](mailto:rjawad1@fordham.edu)  
-**Project Advisor:** Dr. Juntao Chen  
+**Faculty Advisor:** Dr. Juntao Chen  
 **Course Instructor:** Dr. Thaier Hayajneh  
 **Upstream Foundation:** [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) by [Bilawal Sidhu](https://github.com/bilawalsidhu)
+
+[Read Full Paper Inline](#-capstone-research-paper) · [Open PDF Viewer](PAPERS/Aegis_Sea_Capstone_Paper.pdf) · [Results & Benchmarks](#-results--benchmarks) · [Roadmap (Complete)](#-project-roadmap--milestones) · [Quick Start](#-quick-start--local-setup)
+
+<br />
+
+<img src="presentation_assets/live_globe_cables.png" alt="Aegis-Sea 3D Geospatial Operator Console" width="900" />
 
 </div>
 
 ---
 
-## 🌊 Overview
+## 📄 Capstone Research Paper
 
-Over **95% of all intercontinental internet traffic** and more than **$10 trillion in daily financial transactions** travel through an underwater mesh of fiber-optic cables resting on the seabed. Despite their global criticality, these cables are often no thicker than an average garden hose and lie mostly unmonitored in international waters.
+> **Full Paper:** [Open `PAPERS/Aegis_Sea_Capstone_Paper.pdf` in GitHub's Interactive PDF Viewer](PAPERS/Aegis_Sea_Capstone_Paper.pdf) *(10 pages, IEEE format)*  
+> *Note: GitHub strips `<iframe>` and `<embed>` tags in Markdown files, so Page 1 is embedded directly below and Pages 2–10 expand inline right on this page for immediate reading.*
 
-Recent gray-zone incidents in the Baltic and Red Seas—such as the *Newnew Polar Bear* (2023) and *Yi Peng 3* (2024) anchor-dragging cuts—have proven that commercial vessels can drag heavy anchors for over 100 miles, severing critical communication conduits under the guise of "accidental equipment failure."
+<div align="center">
+  <a href="PAPERS/Aegis_Sea_Capstone_Paper.pdf">
+    <img src="docs/media/paper/page-01.png" alt="Aegis-Sea Capstone Paper - Page 1" width="760" />
+  </a>
+</div>
 
-### The Core Cybersecurity Problem
-Existing commercial maritime monitors (e.g., Windward, Spire, MarineTraffic) treat Automatic Identification System (AIS) tracking data as honest ground truth. But maritime tracking operates over **unencrypted, unauthenticated radio frequencies** with zero cryptographic protection. 
+<details>
+<summary><b>📖 Click to Read Full 10-Page IEEE Paper Inline (Pages 2–10)</b></summary>
 
-An adversary attempting sabotage will not broadcast an honest signal saying they are dragging an anchor. Instead, they can turn off transponders, spoof false coordinates using cheap software-defined radios, or inject phantom "ghost ships" to distract operators.
+<div align="center">
+  <br />
+  <img src="docs/media/paper/page-02.png" alt="Aegis-Sea Capstone Paper - Page 2" width="760" /><br /><br />
+  <img src="docs/media/paper/page-03.png" alt="Aegis-Sea Capstone Paper - Page 3" width="760" /><br /><br />
+  <img src="docs/media/paper/page-04.png" alt="Aegis-Sea Capstone Paper - Page 4" width="760" /><br /><br />
+  <img src="docs/media/paper/page-05.png" alt="Aegis-Sea Capstone Paper - Page 5" width="760" /><br /><br />
+  <img src="docs/media/paper/page-06.png" alt="Aegis-Sea Capstone Paper - Page 6" width="760" /><br /><br />
+  <img src="docs/media/paper/page-07.png" alt="Aegis-Sea Capstone Paper - Page 7" width="760" /><br /><br />
+  <img src="docs/media/paper/page-08.png" alt="Aegis-Sea Capstone Paper - Page 8" width="760" /><br /><br />
+  <img src="docs/media/paper/page-09.png" alt="Aegis-Sea Capstone Paper - Page 9" width="760" /><br /><br />
+  <img src="docs/media/paper/page-10.png" alt="Aegis-Sea Capstone Paper - Page 10" width="760" />
+</div>
 
-**Aegis-Sea** asks a stronger cybersecurity question:  
-> **How can we detect physical threats to undersea infrastructure and trigger automated network defense *when the adversary can actively manipulate, spoof, or weaponize the surveillance data we rely on?***
+</details>
 
 ---
 
-## ⚓ Why Undersea Security Is Unique
+## 🌊 Overview
 
-Securing undersea cables presents fundamentally different challenges than traditional land-based network security:
+Roughly **97–99% of all intercontinental internet traffic** and more than **$10 trillion in daily financial transactions** travel through an underwater mesh of optical fiber cables resting on the ocean floor across more than 1.4 million kilometers. Despite their global criticality, these cables are often no wider than a garden hose and lie largely exposed in shallow straits such as the Baltic Sea, Red Sea, and English Channel.
 
-- **Deep Physical Inaccessibility:** Cables lie thousands of meters underwater. A severed line cannot simply be inspected or rebooted by an on-site technician; specialized repair ships take weeks or months to mobilize, costing millions in downtime.
-- **Jurisdictional Void:** Under the UN Convention on the Law of the Sea (UNCLOS), coastal states have limited legal authority to intercept or board foreign-flagged commercial vessels in international waters or Exclusive Economic Zones (EEZs) before damage occurs. Defense must be proactive and automated at the network layer.
-- **Extreme Asymmetry:** A $500 software radio and a commercial anchor can cut off communications for entire nations, while defending thousands of miles of seabed in real time requires autonomous intelligence.
+Recent gray-zone incidents in the Baltic Sea, such as the *Newnew Polar Bear* (October 2023) and *Yi Peng 3* (November 2024) anchor-dragging cuts, demonstrated how commercial vessels can drag heavy anchors for over 100 nautical miles and sever multiple international communication conduits before coastal states can intervene.
+
+### The Cyber-Physical Gap
+- **Military and coast guard consoles** (such as SeaVision) focus on physical domain security and do not connect to civilian telecom cables or internet routing hardware.
+- **Telecom network operation centers (NOCs)** react only after a cable snaps and optical loss-of-light alarms fire, leaving BGP convergence to drop over 120 GB of live traffic during a multi-second blackout.
+- **Commercial ship trackers** blindly trust unencrypted **Automatic Identification System (AIS)** radio broadcasts. Using a $300 Software-Defined Radio (SDR), an attacker can inject fake "ghost ships" over subsea cables to trick naive automated defenses into shifting healthy traffic onto congested backup links (**Failover Denial of Service**).
+
+**Aegis-Sea** bridges ocean surveillance telemetry and automated BGP protection by indexing all 712 global submarine cables, filtering physically impossible or spoofed radio tracks through Zero-Trust kinematic checks, scoring vessel risk across six behavioral dimensions, and holding network failover on unverified ghost decoys while draining confirmed physical cuts before fiber severance.
 
 ---
 
 ## 🎯 Attacker Model & Threat Vectors
 
-Aegis-Sea models an adversary capable of both physical sabotage and electronic/telemetry manipulation:
+Aegis-Sea models an adversary capable of both physical seabed sabotage and RF/telemetry manipulation:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
 │                        ADVERSARY CAPABILITY MODEL                      │
 │                                                                        │
-│   [ Physical Attack Vector ]           [ Cyber / Telemetry Vector ]    │
-│   • Slow anchor-dragging (1–3.5 kn)    • Transponder blackout (dark)   │
-│   • Intentional corridor loitering     • GPS / coordinate spoofing     │
-│   • Perpendicular cutting intercept    • Ghost ship decoys (DoS)       │
+│   [ Physical Attack Vectors ]          [ Cyber / Telemetry Vectors ]   │
+│   • V1: Slow anchor drag (1–3.5 kn)    • V3: SDR GPS teleport jumps    │
+│   • V2: Transponder blackout (dark)    • V4: Phantom ghost ship swarms │
+│                                        • V5: Regional RF jamming       │
 └───────────────────────────────────┬────────────────────────────────────┘
                                     │
                                     ▼
 ┌────────────────────────────────────────────────────────────────────────┐
 │                        AEGIS-SEA DEFENSE LAYER                         │
-│   • High-speed R-tree spatial index over 712 global subsea cables      │
-│   • Telemetry Trust Layer (jump filters & spoofing sanity checks)      │
-│   • Continuous 6-factor kinematic anomaly scoring                      │
-│   • Pre-emptive SDN BGP traffic evacuation before physical cut         │
+│   • 2-Tier R-tree spatial index over 712 global subsea cables          │
+│   • Zero-Trust Validator (35.0 kn jump filter & offshore ghost gate)   │
+│   • 6-Factor composite threat scorer [0, 100] + landing-approach gate  │
+│   • Pre-emptive RFC 7999 / RFC 8326 BGP drain (held on ghost flags)    │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
-1. **Transponder Blackouts ("Going Dark"):** A hostile vessel turns off its AIS transponder miles before reaching a cable corridor, attempting to disappear from monitoring screens. Aegis-Sea detects the sudden silence near sensitive infrastructure, projects a dead-reckoning course, and flags a blackout threat.
-2. **Telemetry & GPS Spoofing:** Adversaries transmit falsified GPS positions or speeds to mask hostile maneuvers or make ships appear in benign locations. Aegis-Sea applies kinematic jump filters to detect physically impossible speed jumps.
-3. **Ghost Ship Decoys (Denial of Service on Network Capacity):** Attackers inject fabricated AIS tracks of phantom ships dragging anchors across cables to trick operators into triggering emergency failovers—unnecessarily congesting backup networks. Aegis-Sea’s trust layer validates target authenticity before triggering failovers.
+1. **Slow Anchor-Drag Sabotage (V1):** Vessels decelerate from 12–24 kn transit speeds to 1.0–3.5 kn across shallow cable corridors while dragging an anchor.
+2. **Transponder Blackouts / Going Dark (V2):** Vessels disable GPS/AIS transmitters before entering a corridor, creating sudden silence while physically continuing toward subsea lines.
+3. **SDR Coordinate Jumps & Spoofing (V3):** Attackers forge AIS broadcasts over VHF so ships appear to teleport (>35 kn implied velocity) either into or away from protected zones.
+4. **Phantom Ghost Ship Swarms / Failover DoS (V4):** Synthetic vessels with zero track history appear inside Cable Protection Zones at anchor-dragging speeds to trigger unnecessary BGP failovers.
+5. **Regional GNSS Jamming (V5):** Electronic warfare in contested seas causes legitimate vessels to jump coordinates simultaneously, requiring systems to distinguish spoofing/jamming from physical sabotage.
 
 ---
 
-## ⚙️ How Aegis-Sea Works
+## ⚙️ System Architecture & Workflow
 
-Aegis-Sea correlates real-time maritime telemetry with global undersea cable geography through four steps:
+### 1. Real-Time Spatial Cable Indexing (`cable_index.py`)
+Aegis-Sea ingests **712 active submarine cable systems** (decomposed into 11,989 geographic segments) from TeleGeography into a 2-tier R-tree index, pruning unrelated cables in **under 0.15 ms** per contact across two watch zones:
+- **Alert Horizon (9.0 NM):** Early tracking envelope with a 300-point rolling history per vessel.
+- **Cable Protection Zone / CPZ (3.0 NM):** Inner restricted seabed corridor.
 
-### 1. High-Speed Cable Mapping
-Using data from TeleGeography, Aegis-Sea indexes all **712 active submarine cable systems** (decomposed into nearly 12,000 geographic segments). A two-tier R-tree spatial index enables the system to check thousands of moving ships against every global cable in **under a millisecond (~0.012 ms)**.
+### 2. Zero-Trust Telemetry Validation (`scorer.py`)
+Every AIS report passes physical plausibility checks before influencing network routing:
+- **Kinematic Jump Filter:** Flags implied segment speeds **> 35.0 kn** (`trust_score = 0.3`) and suppresses automated failover.
+- **Offshore Ghost Decoy Gate:** Flags tracks with `< 3` history samples appearing directly inside offshore CPZs (`not is_landing_approach`) at active dragging speeds (`0.5–3.5 kn`), holding automated BGP failover pending operator verification while preventing 0.0 kn docked harbor and marina false positives.
 
-### 2. Dual Watch Corridors
-Around every undersea cable line, Aegis-Sea establishes two safety perimeters:
-- **Alert Corridor (9 Nautical Miles):** An outer advisory zone where approaching vessel courses, speeds, and telemetry integrity are actively tracked.
-- **Cable Protection Zone (3 Nautical Miles):** An inner restricted zone modeled after international cable protection standards, where dragging anchors or stopping is considered a critical hazard.
+### 3. Six-Factor Composite Threat Scoring (`scorer.py`)
+$$T = \min\bigl(100,\; 30\,S_{\mathrm{prox}} + 20\,S_{\mathrm{speed}} + 20\,S_{\mathrm{loiter}} + 10\,S_{\mathrm{heading}} + 15\,S_{\mathrm{anchor}} + 5\,S_{\mathrm{dark}}\bigr)$$
 
-### 3. Trust-Aware Threat Scoring
-Aegis-Sea evaluates vessel behavior across six continuous factors:
-- **Proximity:** Quadratic distance decay toward the cable line.
-- **Speed Anomaly:** Logistic sigmoid flagging abnormal anchor-dragging speeds (1.0–3.5 knots) vs. normal merchant transit (12–24 knots).
-- **Loitering:** Dwell time spent lingering directly inside the cable corridor.
-- **Heading Alignment:** Whether a vessel is tracking parallel along the cable trench or cutting across it.
-- **Anchor Catch Signature:** Sharp deceleration inside the protection zone while maintaining propulsion.
-- **Telemetry Trust / Blackout:** Penalizing transponder silence or erratic coordinate jumps.
-
-### 4. Automated Incident Response
-Threat scores scale from 0 to 100 across four operational tiers:
-
-| Level | Badge | Meaning | System Action |
-| :---: | :---: | :--- | :--- |
-| 🟢 | **Normal** | Standard cruising transit | Monitored in background; no alarms. |
-| 🟡 | **Advisory** | Entering corridor or moving slowly | Highlighted on 3D globe; polling rate doubled. |
-| 🟠 | **High Alert** | Suspicious maneuver, loiter, or dark vessel | Automated webhook dispatched to security operations teams. |
-| 🔴 | **Critical** | Anchor drop or imminent severance detected | Emergency webhook triggered; **simulates pre-emptive SDN BGP traffic drain** to backup links before the physical cable is cut. |
+| Threat Tier | Score Range | Operational Behavior |
+| :---: | :---: | :--- |
+| 🟢 **NORMAL** | `0.0 – 44.9` | Standard transit or docked vessel; background monitoring only. |
+| 🟡 **ADVISORY** | `45.0 – 64.9` | Entering 9.0 NM alert corridor or elevated speed anomaly; highlighted on 3D globe. |
+| 🟠 **HIGH** | `65.0 – 79.9` | Suspicious loitering, course alignment, or blackout; SOAR alert dispatched. |
+| 🔴 **CRITICAL** | `80.0 – 100.0` | Confirmed physical anchor-drag profile; triggers pre-emptive RFC 7999 / RFC 8326 BGP graceful drain if telemetry trust is verified. |
 
 ---
 
-## 🖥️ System Architecture
+## 📊 Results & Benchmarks
 
-Aegis-Sea combines an interactive 3D global visualization frontend with a fast, isolated Python threat engine:
+### Comparative Detection Benchmark Across 1,200 Maritime Contacts (`benchmark.py`)
 
-```
-┌────────────────────────────────────────────────────────────────────────┐
-│                        GOD'S EYE VIEW (FRONTEND)                       │
-│   • 3D CesiumJS photorealistic globe running in your browser           │
-│   • Displays live ships, 712 subsea cables, and threat risk halos      │
-│   • Interactive tactical dashboard for security operators              │
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    │  Polls /api/vessels
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│                        AEGIS-ENGINE (PYTHON BACKEND)                   │
-│   • High-speed R-tree spatial index (< 0.02 ms distance lookups)       │
-│   • Telemetry Trust Layer (filters spoofed jumps & flags dark ships)   │
-│   • Continuous 6-factor threat scoring engine                          │
-│   • Automated alert webhook dispatcher                                 │
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    │  Dispatches alerts
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│                      AUTOMATED INCIDENT RESPONSE                       │
-│   • Webhook alerts to security operations centers (SOC)                │
-│   • Simulated Software-Defined Network (SDN) pre-cut failover          │
-└────────────────────────────────────────────────────────────────────────┘
-```
+Evaluated across 600 normal cargo vessels, 150 coastal harbor tugs, 150 slow fishing boats, 100 *Yi Peng 3* style anchor draggers, 100 SDR GPS jump attacks, 50 slow drift spoof tracks, and 50 phantom ghost decoys:
+
+| Detector Architecture | Accuracy | Precision | Recall | F1-Score | False Positive Rate (FPR) | Failover DoS Vuln. Rate | Mean Latency |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **NaiveGeofence** | 68.8% | 21.1% | 100.0% | 0.348 | 34.0% | 100.0% | 58.2 µs |
+| **KinematicML** | 62.4% | 18.1% | 100.0% | 0.307 | 41.0% | 100.0% | 0.8 µs |
+| **AegisSea (Proposed)** | **94.9%** | **62.1%** | **100.0%** | **0.766** | **5.5%** | **0.0%** | **105.8 µs** |
+
+### Cyber-Physical Network Convergence Under 100 Gbps Cable Cut (`network_sim.py`)
+
+Simulated 65 Gbps load on a 100 Gbps subsea cable (38 ms RTT) with an 80 Gbps backup ring (78 ms RTT), dragger entry at `t = 60 s`, and physical severance at `t = 120 s`:
+
+| Metric | Reactive Loss-of-Light (Status Quo) | Aegis-Sea Pre-emptive BGP Evacuation |
+| :--- | :---: | :---: |
+| **Total Outage Duration** | 24.0 s | **0.0 s** |
+| **Total Data Lost** | 123.91 GB (991.3 Gb) | **0.0 GB** |
+| **Peak Packet Drop Rate** | 100.0% | **0.0%** |
+| **Service Availability** | 90.0% | **100.0%** |
+| **Mean End-to-End RTT Latency** | 84.1 ms | **67.9 ms** |
 
 ---
 
 ## 🗺️ Project Roadmap & Milestones
 
-Designed for execution across the Fall 2026 academic semester:
+Executed across the Fall 2026 academic semester (**All Phases Complete**):
 
 ```mermaid
 flowchart LR
-    subgraph S1["Oct 10 – Oct 17"]
-        P0["<b>Phase 0: Scaffolding</b><br/>R-tree Cable Index & Literature"]
-    end
-
-    subgraph S2["Oct 18 – Oct 26"]
-        P1["<b>Phase 1: Threat Engine</b><br/>Attacker Model & Trust Scorer"]
-    end
-
-    subgraph S3["Oct 27 – Nov 09"]
-        P2["<b>Phase 2: Red Team Testbed</b><br/>Attack Scenarios & Failover"]
-    end
-
-    subgraph S4["Nov 10 – Dec 02"]
-        P3["<b>Phase 3: Resilient Benchmarks</b><br/>Naive vs Trust-Aware & Paper"]
-    end
-
-    subgraph S5["Dec 03 – Dec 05"]
-        P4["<b>Phase 4: Capstone Defense</b><br/>Live Demo Video & Presentation"]
-    end
-
-    P0 --> P1 --> P2 --> P3 --> P4
+    P0["<b>Phase 0: Scaffolding</b><br/>Complete · R-tree & Lit Review"] --> P1["<b>Phase 1: Threat Engine</b><br/>Complete · Zero-Trust & Scorer"]
+    P1 --> P2["<b>Phase 2: Red Team Testbed</b><br/>Complete · 3D Scenarios & BGP"]
+    P2 --> P3["<b>Phase 3: Benchmarks & Paper</b><br/>Complete · 1,200 Tracks & IEEE Draft"]
+    P3 --> P4["<b>Phase 4: Capstone Defense</b><br/>Complete · Presentation & Final PDF"]
 ```
 
 | Phase | Time Horizon | Status | Key Focus & Technical Deliverables | Academic Milestone |
 | :---: | :---: | :---: | :--- | :---: |
 | **Phase 0** | **Oct 10 – Oct 17** | ✅ **Complete** | Environment setup, R-tree cable indexing (`shapely`/`rtree`), literature review | **Related Work (Oct 17)** |
-| **Phase 1** | **Oct 18 – Oct 26** | ✅ **Complete** | Formalize Attacker Model, build Telemetry Trust Layer & scoring engine in `aegis-engine` | *Core Engine Verification* |
-| **Phase 2** | **Oct 27 – Nov 09** | ✅ **Complete** | Adversarial **Red Team Simulation Testbed**, 3D visual threat layer, and automated BGP evacuation dispatcher | **Progress Report (Oct 31)** |
-| **Phase 3** | **Nov 10 – Dec 02** | ✅ **Complete** | Benchmark **Naive Detectors vs. Aegis-Sea Trust-Aware Detector** under spoofing; Research Paper | **Draft Report (Dec 03)** |
-| **Phase 4** | **Dec 03 – Dec 05** | 🟡 **In Progress** | High-definition screencast demo video, defense slide deck | **Final Presentation (Dec 05)** |
+| **Phase 1** | **Oct 18 – Oct 26** | ✅ **Complete** | Attacker Model, Zero-Trust Telemetry Validation, 6-factor scorer & FastAPI service | *Core Engine Verification* |
+| **Phase 2** | **Oct 27 – Nov 09** | ✅ **Complete** | Adversarial **Red Team Simulation Testbed**, 3D threat halos/scrubber, BGP evacuation dispatcher | **Progress Report (Oct 31)** |
+| **Phase 3** | **Nov 10 – Dec 03** | ✅ **Complete** | Benchmark **NaiveGeofence & KinematicML vs. Aegis-Sea** across 1,200 tracks; network convergence sim | **Draft Report (Dec 03)** |
+| **Phase 4** | **Dec 03 – Dec 10** | ✅ **Complete** | Coastal false-positive fixes, 3D UI rail hardening (97 tests), capstone slides & final 10-page IEEE PDF | **Final Defense & Paper** |
 
-### Phase 0: Scaffolding & Geospatial Indexing `Oct 10 – Oct 17`
-- [x] Establish and verify local God's Eye View runtime (Node.js 24 LTS + Vite + Cesium).
-- [x] Inspect and document live AISStream WebSocket and TeleGeography cable layers.
-- [x] Initialize Python environment (`aegis-engine/`) with `shapely`, `rtree`, `fastapi`, and `pydantic`.
-- [x] Build `CableCorridorIndex` with R-tree spatial indexing over all 712 subsea cable geometries.
-- [x] Compile reference literature library (15 academic papers) and mapping matrix.
-- [x] Finalize and submit the **Related Work** literature review document.
+### Phase Checklists
 
-### Phase 1: Threat Scoring Core & Attacker Model `Oct 18 – Oct 26`
-- [x] Formalize Attacker Model specifications (spoofing capabilities, blackout tactics, ghost ship decoys).
-- [x] Build `AISPoller` client polling `/api/vessels` with in-memory ring-buffer caching and kinematic filters.
-- [x] Implement Telemetry Trust Layer and 6-factor scoring engine in `aegis.scorer`.
-- [x] Construct FastAPI service exposing `GET /api/threats`, `GET /api/threats/{mmsi}`, and `POST /api/evaluate`.
-- [x] Integrate Node.js reverse proxy (`server/providers/aegis.js`) to seamlessly route `/api/threats`.
-- [x] Achieve 100% test pass rate across 29 automated unit and API integration tests.
-
-### Phase 2: Red Team Simulation Testbed & Visual Threat Layer `Oct 27 – Nov 9` *(Complete)*
-- [x] Build adversarial **Red Team simulation testbed** (`aegis.simulation`) and CLI runner (`run_simulation.py`).
-- [x] Author test scenarios injecting spoofed GPS jumps, Baltic Sea anchor drag sabotage (*Yi Peng 3* profile), and phantom ghost ship decoys.
-- [x] Benchmark baseline naive geofencing (33.3% accuracy) against Aegis-Sea trust layer (100% accuracy) with documented results (`docs/SIMULATION_RESULTS.md`).
-- [x] Verify 42 automated unit, API, dispatcher, and simulation tests passing across the Python engine.
-- [x] Connect visual threat halos, adversary ship models, seabed anchor drag trenches, and tactical alert banner to the 3D Cesium globe in God's Eye View.
-- [x] Implement `AlertDispatcher` with SOAR JSON webhook emission and pre-computed BGP evacuation payloads (`aegis.dispatcher`).
-- [ ] Complete and submit the **Progress Report** (due Oct 31).
-
-### Phase 3: Resilient Benchmarking & Research Paper Authoring `Nov 10 – Dec 3` *(Complete)*
-- [x] Benchmark **Naive Detectors** (pure distance/speed geofencing) and **Kinematic ML Anomaly Detectors** vs. **Aegis-Sea Trust-Aware Detector** across 1,200 labeled trajectories (`aegis/benchmark.py`).
-- [x] Generate empirical performance charts, ROC curves, and false-alarm suppression metrics (`presentation_assets/figure_*.png`).
-- [x] Formulate Stackelberg game-theoretic security model solving optimal equilibrium threshold $\theta^* = 67.5$ (`aegis/game_theory.py`).
-- [x] Model cyber-physical network convergence proving 123.9 GB packet loss eliminated via 450 ms pre-emptive BGP evacuation (`aegis/network_sim.py`).
-- [x] Implement optical OTDR backscatter Rayleigh strain sensor fusion for dual-layer physical attribution (`aegis/otdr_fusion.py`).
-- [x] Author the complete IEEE conference research paper draft (`PAPERS/Aegis_Sea_IEEE_Conference_Paper.md`).
-- [x] Update experimental simulation results report (`docs/SIMULATION_RESULTS.md`).
-
-### Phase 4: Final Demonstration & Presentation `Dec 3 – Dec 5` *(Active)*
-- [ ] Record a high-definition screencast demonstrating an anchor-drag and telemetry spoofing attack triggering proactive SDN rerouting.
-- [ ] Prepare slide presentation covering threat landscape, architecture, model, and metrics.
-- [ ] Deliver **Final Capstone Defense & Presentation** (Dec 5).
+- **Phase 0: Scaffolding & Geospatial Indexing (`Oct 10 – Oct 17`)** ✅
+  - [x] Verify local God's Eye View runtime (Node.js 24 LTS + Vite + CesiumJS) and live AISStream / TeleGeography layers.
+  - [x] Initialize Python engine (`aegis-engine/`) with `shapely`, `rtree`, `fastapi`, and `pydantic`.
+  - [x] Build `CableCorridorIndex` with 2-tier R-tree indexing across 712 global subsea cables.
+  - [x] Compile 15+ reference academic papers (`PAPERS/`) and complete Related Work review.
+- **Phase 1: Threat Scoring Core & Attacker Model (`Oct 18 – Oct 26`)** ✅
+  - [x] Formalize cyber-physical attacker vectors (anchor drag, dark vessels, GPS teleport jumps, ghost decoys, regional jamming).
+  - [x] Build `AISPoller` with 300-point per-vessel rolling telemetry history and kinematic jump filters.
+  - [x] Implement 6-factor threat scoring (`aegis/scorer.py`) and FastAPI endpoints (`/api/threats`, `/api/evaluate`) proxied via `server/providers/aegis.js`.
+- **Phase 2: Red Team Simulation Testbed & Visual Threat Layer (`Oct 27 – Nov 09`)** ✅
+  - [x] Build interactive Red Team attack injectors (*Yi Peng 3* Sabotage, GPS Spoof Jump, Ghost Ship Decoy) in the 3D console.
+  - [x] Integrate 3D threat halos, seabed drag trenches, floating vessel trust cards, and timeline scrubber inside the Aegis left rail panel.
+  - [x] Implement `AlertDispatcher` with SOAR webhook and pre-emptive BGP RFC 7999 / RFC 8326 drain payloads (`aegis/dispatcher.py`) and submit Progress Report.
+- **Phase 3: Resilient Benchmarking & Paper Authoring (`Nov 10 – Dec 03`)** ✅
+  - [x] Run 1,200-trajectory benchmark (`aegis/benchmark.py`): **94.9% accuracy**, **5.5% FPR**, **0.0% Failover DoS vulnerability**.
+  - [x] Model discrete-time BGP convergence (`aegis/network_sim.py`): **450 ms evacuation**, **0.0 s outage**, **123.91 GB preserved**.
+  - [x] Update experimental documentation (`docs/SIMULATION_RESULTS.md`).
+- **Phase 4: Hardening, Defense Presentation & Final IEEE Paper (`Dec 03 – Dec 10`)** ✅
+  - [x] Eliminate coastal/marina `0.0 kn` false ghost badges (`is_landing_approach` + `0.5–3.5 kn` offshore bounds), resolve open-ocean click 404s via on-demand `POST /api/evaluate`, and unify 3D simulation entity cleanup.
+  - [x] Deliver final Capstone presentation (`Aegis_Sea_Progress_Report_Rayed_Jawad.pptx`).
+  - [x] Finalize and publish the 10-page IEEE Capstone Paper ([`PAPERS/Aegis_Sea_Capstone_Paper.pdf`](PAPERS/Aegis_Sea_Capstone_Paper.pdf)) with 97 passing automated tests (62 Python backend + 35 Node UI rail layout tests).
 
 ---
 
 ## 🚀 Quick Start & Local Setup
 
 ### Prerequisites
-- **Node.js:** Node 24 LTS (`>=24.14.0`) or Node 26
+- **Node.js:** Node 24 LTS (`>=24.14.0`)
 - **Python:** Python 3.10+
 - **Git**
 
----
-
-### 1. Start the 3D Map (Frontend)
+### 1. Start the Threat Engine (Python Backend)
 ```bash
-# Clone the repository
-git clone https://github.com/R4Y3D/aegis-sea.git
-cd aegis-sea
-
-# Install frontend dependencies
-npm ci
-
-# Start the local development server
-npm run dev
-```
-Open **`http://localhost:4173`** in your browser. Toggle the **Vessels** and **Submarine Cables** layers in the display controls.
-
-> **Optional:** To stream live worldwide vessel data, sign up for a free key at [aisstream.io](https://aisstream.io/) and create a `.env` file in the root directory:
-> ```env
-> AISSTREAM_API_KEY=your_api_key_here
-> ```
-
----
-
-### 2. Start the Threat Engine (Python Backend)
-Open a new terminal window:
-```bash
-# Move to the engine folder
 cd aegis-engine
-
-# Create and activate a Python virtual environment
 python -m venv .venv
 
 # On Windows:
-.venv\Scripts\Activate.ps1
+.\.venv\Scripts\activate
 # On macOS / Linux:
 # source .venv/bin/activate
 
-# Install requirements
 pip install -r requirements.txt
+uvicorn aegis.main:app --host 0.0.0.0 --port 8000
+```
 
-# Run the automated tests to verify everything is working
-pytest tests/
+### 2. Start the 3D Geospatial Console (Frontend + Proxy)
+In a separate terminal at the repository root:
+```bash
+npm install
+npm run dev
+```
+Open **`http://localhost:4173`** in your browser. Enable **Vessels** and **Submarine Cables** under **DATA LAYERS** and use **AEGIS SUBSEA DEFENSE** on the left rail to monitor live corridors or trigger Red-Team attack simulations.
+
+> **Optional Live AIS Feed:** Sign up for a free key at [aisstream.io](https://aisstream.io/) and set `AISSTREAM_API_KEY` in a `.env` file at the project root.
+
+### 3. Run All 97 Automated Tests
+```bash
+pytest -q aegis-engine
+node --test src/ui/panelRails.test.mjs
 ```
 
 ---
 
 ## 📁 Repository Structure
 
-```
+```text
 aegis-sea/
-├── server/                   # Node.js backend & local development server
-│   └── providers/
-│       └── vessels/          # Live vessel streaming & cache
-│
-├── src/                      # Frontend client (CesiumJS 3D Globe)
-│   ├── layers/
-│   │   ├── vessels/          # Ship billboard markers & info cards
-│   │   └── submarineCables/  # 3D undersea cable lines & landing points
-│   └── data/local_data/      # GeoJSON cable dataset (TeleGeography)
-│
-├── aegis-engine/             # Dedicated Python Threat Detection Engine
+├── PAPERS/
+│   ├── Aegis_Sea_Capstone_Paper.pdf   # Final 10-page IEEE Capstone Paper
+│   └── 01..15_*.pdf                   # Referenced academic literature library
+├── aegis-engine/
 │   ├── aegis/
-│   │   ├── cable_index.py    # Spatial index for 712 subsea cables
-│   │   ├── config.py         # System settings, zones & thresholds
-│   │   └── models.py         # Data schemas
-│   └── tests/                # Automated unit & performance test suite
-│
-├── docs/                     # Detailed project documentation & literature notes
-└── PAPERS/                   # Reference academic research library
+│   │   ├── main.py                    # FastAPI server (/api/threats, /api/evaluate, /api/simulations)
+│   │   ├── cable_index.py             # 2-tier R-tree spatial index over 712 subsea cables
+│   │   ├── poller.py                  # Live AIS vessel polling & 300-point rolling track cache
+│   │   ├── scorer.py                  # Zero-Trust validators & 6-factor threat scoring engine
+│   │   ├── dispatcher.py              # SOAR webhook & pre-emptive RFC 7999/8326 BGP drain payloads
+│   │   ├── benchmark.py               # 1,200-track benchmark comparing NaiveGeofence, KinematicML, AegisSea
+│   │   └── network_sim.py             # Discrete-time 100 Gbps subsea cable cut BGP convergence simulator
+│   └── tests/                         # 62 automated Python backend unit & integration tests
+├── server/
+│   └── providers/aegis.js             # Node.js reverse proxy routing /api/threats and /api/evaluate
+├── src/
+│   ├── layers/
+│   │   ├── aegisThreatLayer.js        # 3D Cesium threat halos, trenches & scenario playback
+│   │   └── vessels/cards.js           # Floating vessel telemetry trust & score cards
+│   ├── services/aegisThreatService.js # On-demand /api/evaluate & live corridor polling client
+│   └── ui/
+│       ├── aegisThreatPanel.js        # Left-rail Aegis Subsea Defense controls & scrubber
+│       └── panelRails.test.mjs        # 35 Node DOM layout & rail geometry regression tests
+└── docs/
+    ├── media/paper/page-01..10.png    # Rendered pages of the final paper for README inline reading
+    ├── LITERATURE_MAPPING.md          # Research-to-implementation mapping
+    └── SIMULATION_RESULTS.md          # Detailed experimental benchmark logs
 ```
-
----
-
-## 📚 Academic Research & Documentation
-
-- **[Read the Full IEEE Capstone Paper (PDF)](PAPERS/Aegis_Sea_Capstone_Paper.pdf):** *AEGIS-SEA: Resilient Cyber-Physical Threat Intelligence and Automated Pre-emptive Failover for Subsea Optical Fiber Infrastructure* (opens directly in GitHub's built-in scrollable PDF viewer).
-- For technical background on the academic research papers informing this project, see [`docs/LITERATURE_MAPPING.md`](docs/LITERATURE_MAPPING.md).
-- Reference publications and monographs are archived in [`PAPERS/`](PAPERS/).
 
 ---
 
 ## 👏 Acknowledgments & Credits
 
-- **[God's Eye View](https://github.com/bilawalsidhu/gods-eye-view)** by [Bilawal Sidhu](https://github.com/bilawalsidhu) — The open-source 3D spatial intelligence globe that serves as our visualization layer. Upstream documentation is preserved in [`docs/UPSTREAM_README.md`](docs/UPSTREAM_README.md).
-- **[TeleGeography](https://www.submarinecablemap.com/)** — Comprehensive global submarine cable routes and landing station datasets.
-- **[AISStream.io](https://aisstream.io/)** — Real-time worldwide Automatic Identification System telemetry.
-- **[CesiumJS](https://cesium.com/)** — Open-source 3D geospatial rendering engine.
-- **Dr. Juntao Chen** — Project Advisor, Assistant Professor, Department of Computer and Information Sciences & Fordham Center for Cybersecurity.
-- **Dr. Thaier Hayajneh** — Course Instructor (CISC 6090: Capstone in Cybersecurity), University Professor & Director of the Fordham Center for Cybersecurity.
+- **[God's Eye View](https://github.com/bilawalsidhu/gods-eye-view)** by [Bilawal Sidhu](https://github.com/bilawalsidhu) - Open-source 3D spatial intelligence globe serving as the visualization foundation. Upstream documentation is preserved in [`docs/UPSTREAM_README.md`](docs/UPSTREAM_README.md).
+- **[TeleGeography](https://www.submarinecablemap.com/)** - Global submarine cable routes and landing station datasets.
+- **[AISStream.io](https://aisstream.io/)** - Real-time worldwide Automatic Identification System telemetry.
+- **[CesiumJS](https://cesium.com/)** - Open-source 3D geospatial rendering engine.
+- **Dr. Juntao Chen** - Faculty Advisor, Assistant Professor, Department of Computer and Information Sciences & Fordham Center for Cybersecurity.
+- **Dr. Thaier Hayajneh** - Course Instructor (CISC 6090: Capstone in Cybersecurity), University Professor & Director of the Fordham Center for Cybersecurity.
 
 ---
 
