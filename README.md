@@ -9,6 +9,7 @@
 [![Node.js 24 LTS](https://img.shields.io/badge/Node.js-24%20LTS-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![CesiumJS](https://img.shields.io/badge/CesiumJS-3D%20Globe-68A063?logo=cesium&logoColor=white)](https://cesium.com/)
 [![Built On: God's Eye View](https://img.shields.io/badge/Built%20On-God's%20Eye%20View-F97316)](https://github.com/bilawalsidhu/gods-eye-view)
+[![Capstone Paper (PDF)](https://img.shields.io/badge/Capstone%20Paper-Read%20PDF-1D4ED8)](PAPERS/Aegis_Sea_Capstone_Paper.pdf)
 
 **Defending the physical backbone of the global internet when the surveillance telemetry itself cannot be trusted.**
 
@@ -306,8 +307,7 @@ aegis-sea/
 
 ## 📚 Academic Research & Documentation
 
-A formal research paper detailing the underlying algorithms, attacker model, and empirical red-team benchmarks is being authored as part of this capstone project. 
-
+- **[Read the Full IEEE Capstone Paper (PDF)](PAPERS/Aegis_Sea_Capstone_Paper.pdf):** *AEGIS-SEA: Resilient Cyber-Physical Threat Intelligence and Automated Pre-emptive Failover for Subsea Optical Fiber Infrastructure* (opens directly in GitHub's built-in scrollable PDF viewer).
 - For technical background on the academic research papers informing this project, see [`docs/LITERATURE_MAPPING.md`](docs/LITERATURE_MAPPING.md).
 - Reference publications and monographs are archived in [`PAPERS/`](PAPERS/).
 
