@@ -35,7 +35,6 @@
 ## 📄 Capstone Research Paper
 
 > **Full Paper:** [Open `PAPERS/Aegis_Sea_Capstone_Paper.pdf` in GitHub's Interactive PDF Viewer](PAPERS/Aegis_Sea_Capstone_Paper.pdf) *(10 pages, IEEE format)*  
-> *Note: GitHub strips `<iframe>` and `<embed>` tags in Markdown files, so Page 1 is embedded directly below and Pages 2–10 expand inline right on this page for immediate reading.*
 
 <div align="center">
   <a href="PAPERS/Aegis_Sea_Capstone_Paper.pdf">
