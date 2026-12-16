@@ -316,10 +316,19 @@ class ThreatScorer:
                     trust.trust_score = 0.3  # Severely penalize telemetry credibility
 
         # Ghost Ship Decoy Check: A synthetic target popping up with 0 prior history
-        # already inside dragging speed bounds specifically INSIDE A CABLE PROTECTION ZONE (CPZ).
-        # Normal vessels in open ocean or outside the CPZ must never be flagged as cable decoys.
-        in_cpz = closest_cable is not None and getattr(closest_cable, "in_cpz", False)
-        if in_cpz and len(history) < self.config.ghost_track_min_samples and current_sog <= 3.5:
+        # already inside active dragging speed bounds (0.5 to 3.5 kn) inside an offshore
+        # Cable Protection Zone (CPZ). Stationary vessels (0.0 kn) and coastal landing
+        # approaches (ports/marinas) must not be flagged as cable decoys.
+        in_offshore_cpz = (
+            closest_cable is not None
+            and getattr(closest_cable, "in_cpz", False)
+            and not getattr(closest_cable, "is_landing_approach", False)
+        )
+        if (
+            in_offshore_cpz
+            and len(history) < self.config.ghost_track_min_samples
+            and 0.5 <= current_sog <= 3.5
+        ):
             trust.is_ghost_candidate = True
 
         return trust

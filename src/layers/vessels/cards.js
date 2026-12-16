@@ -158,7 +158,11 @@ export function createCards({
       if (threat.telemetry_trust) {
         if (threat.telemetry_trust.is_jump) {
           details.push(`⚡ Telemetry: SPOOFED JUMP (${Number(threat.telemetry_trust.implied_speed_knots || 0).toFixed(1)} kn)`);
-        } else if (threat.telemetry_trust.is_ghost_candidate && threat.closest_cable?.in_alert_corridor) {
+        } else if (
+          threat.telemetry_trust.is_ghost_candidate &&
+          threat.closest_cable?.in_alert_corridor &&
+          threat.threat_level !== 'NORMAL'
+        ) {
           details.push('👻 Telemetry: PHANTOM GHOST DECOY');
         } else if (threat.telemetry_trust.is_dark) {
           details.push('⚠️ Telemetry: AIS SILENCE / DARK');
